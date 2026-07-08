@@ -15,6 +15,6 @@
     "@revideo/ui": "0.10.3",
     "@revideo/cli": "0.10.3",
     "typescript": "5.5.4",
-    "vite": "^4.5"
+    "vite": "^6.4"
   }
 }
